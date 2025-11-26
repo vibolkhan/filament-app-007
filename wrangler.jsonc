@@ -1,0 +1,27 @@
+/**
+ * For more details on how to configure Wrangler, refer to:
+ * https://developers.cloudflare.com/workers/wrangler/configuration/
+ */
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "filament-app-007",
+	"main": "src/index.ts",
+	"compatibility_date": "2025-03-03",
+    "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "mrp-laravel",
+          "database_id": "1296623f-f56d-456e-9042-947549104056"
+        }
+    ],
+    "secrets_store_secrets": [
+        {
+            "store_id": "0a8de7f8d9814657aeab64edee1b5ebb",
+            "binding": "SECRET",
+            "secret_name": "mr-vb"
+        }
+    ],
+	"observability": {
+		"enabled": true
+	}
+}
